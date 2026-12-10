@@ -1,0 +1,28 @@
+[project]
+name = "grf-api-workspace"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "grf-api",
+    "grf-core",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/grf_core",
+    "packages/grf_api",
+    "packages/grf_ml",
+]
+
+[tool.uv.sources]
+grf-core = { workspace = true }
+grf-api = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]

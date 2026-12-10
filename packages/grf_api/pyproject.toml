@@ -1,0 +1,23 @@
+[project]
+name = "grf-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "VardanMittal", email = "mittalvardan101@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.166.0",
+    "grf-core",
+    "onnxruntime>=1.32.0",
+    "uvicorn[standard]>=0.56.0",
+    "websockets>=17.4",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+grf-core = { workspace = true }

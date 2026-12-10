@@ -1,0 +1,25 @@
+[project]
+name = "grf-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "VardanMittal", email = "mittalvardan101@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "grf-core",
+    "hydra-core>=1.3.8",
+    "mlflow>=3.18.1",
+    "onnx>=1.23.2",
+    "onnxscript>=0.7.2",
+    "scikit-learn>=1.10.0",
+    "torch>=2.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+grf-core = { workspace = true }
