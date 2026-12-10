@@ -962,6 +962,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "grf-api" },
     { name = "grf-core" },
+    { name = "grf-ml" },
 ]
 
 [package.dev-dependencies]
@@ -977,6 +978,7 @@ dev = [
 requires-dist = [
     { name = "grf-api", editable = "packages/grf_api" },
     { name = "grf-core", editable = "packages/grf_core" },
+    { name = "grf-ml", editable = "packages/grf_ml" },
 ]
 
 [package.metadata.requires-dev]
@@ -1015,6 +1017,8 @@ dependencies = [
     { name = "mlflow" },
     { name = "onnx" },
     { name = "onnxscript" },
+    { name = "pandas" },
+    { name = "pyarrow" },
     { name = "scikit-learn" },
     { name = "torch" },
 ]
@@ -1026,6 +1030,8 @@ requires-dist = [
     { name = "mlflow", specifier = ">=3.18.1" },
     { name = "onnx", specifier = ">=1.23.2" },
     { name = "onnxscript", specifier = ">=0.7.2" },
+    { name = "pandas", specifier = ">=3.1.2" },
+    { name = "pyarrow", specifier = ">=26.0.1" },
     { name = "scikit-learn", specifier = ">=1.10.0" },
     { name = "torch", specifier = ">=2.15.0" },
 ]

@@ -5,6 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "grf-api",
     "grf-core",
+    "grf-ml",
 ]
 
 [tool.uv.workspace]
@@ -17,6 +18,7 @@ members = [
 [tool.uv.sources]
 grf-core = { workspace = true }
 grf-api = { workspace = true }
+grf-ml = { workspace = true }
 
 [dependency-groups]
 dev = [

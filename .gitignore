@@ -18,3 +18,4 @@ mlruns/
 # OS & Secrets
 .env
 .DS_Store
+data/processed/
